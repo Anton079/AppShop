@@ -1,0 +1,110 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\mycode\\facultate\\AppShop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DE152EAE-568B-4FCB-AFCC-A27FDACF57F5}|AppShop\\AppShop.csproj|c:\\mycode\\facultate\\appshop\\appshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE152EAE-568B-4FCB-AFCC-A27FDACF57F5}|AppShop\\AppShop.csproj|solutionrelative:appshop\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE152EAE-568B-4FCB-AFCC-A27FDACF57F5}|AppShop\\AppShop.csproj|c:\\mycode\\facultate\\appshop\\appshop\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE152EAE-568B-4FCB-AFCC-A27FDACF57F5}|AppShop\\AppShop.csproj|solutionrelative:appshop\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE152EAE-568B-4FCB-AFCC-A27FDACF57F5}|AppShop\\AppShop.csproj|c:\\mycode\\facultate\\appshop\\appshop\\products\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE152EAE-568B-4FCB-AFCC-A27FDACF57F5}|AppShop\\AppShop.csproj|solutionrelative:appshop\\products\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE152EAE-568B-4FCB-AFCC-A27FDACF57F5}|AppShop\\AppShop.csproj|c:\\mycode\\facultate\\appshop\\appshop\\users\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DE152EAE-568B-4FCB-AFCC-A27FDACF57F5}|AppShop\\AppShop.csproj|solutionrelative:appshop\\users\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DE152EAE-568B-4FCB-AFCC-A27FDACF57F5}|AppShop\\AppShop.csproj|c:\\mycode\\facultate\\appshop\\appshop\\appshop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DE152EAE-568B-4FCB-AFCC-A27FDACF57F5}|AppShop\\AppShop.csproj|solutionrelative:appshop\\appshop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\mycode\\facultate\\AppShop\\AppShop\\Products\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "AppShop\\Products\\Models\\Product.cs",
+              "ToolTip": "C:\\mycode\\facultate\\AppShop\\AppShop\\Products\\Models\\Product.cs",
+              "RelativeToolTip": "AppShop\\Products\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T18:43:40.387Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\mycode\\facultate\\AppShop\\AppShop\\Users\\Models\\User.cs",
+              "RelativeDocumentMoniker": "AppShop\\Users\\Models\\User.cs",
+              "ToolTip": "C:\\mycode\\facultate\\AppShop\\AppShop\\Users\\Models\\User.cs",
+              "RelativeToolTip": "AppShop\\Users\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T17:48:53.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\mycode\\facultate\\AppShop\\AppShop\\Program.cs",
+              "RelativeDocumentMoniker": "AppShop\\Program.cs",
+              "ToolTip": "C:\\mycode\\facultate\\AppShop\\AppShop\\Program.cs",
+              "RelativeToolTip": "AppShop\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T17:49:26.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\mycode\\facultate\\AppShop\\AppShop\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "AppShop\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\mycode\\facultate\\AppShop\\AppShop\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "AppShop\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-12T17:50:33.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppShop.csproj",
+              "DocumentMoniker": "C:\\mycode\\facultate\\AppShop\\AppShop\\AppShop.csproj",
+              "RelativeDocumentMoniker": "AppShop\\AppShop.csproj",
+              "ToolTip": "C:\\mycode\\facultate\\AppShop\\AppShop\\AppShop.csproj",
+              "RelativeToolTip": "AppShop\\AppShop.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-12T17:51:11.991Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
